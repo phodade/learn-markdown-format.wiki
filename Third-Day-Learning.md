@@ -79,8 +79,11 @@
 •	They allow for clear and concise communication of ideas, facilitating better comprehension for readers.
 
 •	This Markdown syntax will render as:
+
 	                  Main Point:
+
 o	Subpoint 1
+
 o	Subpoint 2
 
 
