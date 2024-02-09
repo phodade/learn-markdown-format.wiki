@@ -14,7 +14,7 @@
 ## Heading 2
 ### Heading 3
 
-	### You can emphasize text by making it bold or italic:
+### You can emphasize text by making it bold or italic:
 **Bold text**
 *Italic text*
 
