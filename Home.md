@@ -14,18 +14,18 @@
 ## Heading 2
 ### Heading 3
 
-You can emphasize text by making it bold or italic:
+  You can emphasize text by making it bold or italic:
 **Bold text**
 *Italic text*
 
-Lists can be easily created with hyphens or numbers:
+  Lists can be easily created with hyphens or numbers:
 - Item 1
 - Item 2
 
 1. First item
 2. Second item
 
-Links and images can be inserted using brackets and parentheses:
+  Links and images can be inserted using brackets and parentheses:
 [Link text](https://www.example.com)
 ![Image Alt Text](image.jpg)
 
@@ -95,12 +95,12 @@ o	Subpoint 2
 •	Images follow a similar syntax but with an exclamation mark (!) preceding the square brackets.
 
 
-	### To add a link in Markdown, you use the following syntax:
+	To add a link in Markdown, you use the following syntax:
                              [Link text](URL)
 
-	### You would write it like this:
+	You would write it like this:
                 [Visit OpenAI's website](https://openai.com/)
 
-	### In this example:
+	In this example:
              [Visit OpenAI's website] is the text that will be displayed as the clickable link.
             (https://openai.com) is the URL that the link will direct to when clicked.
