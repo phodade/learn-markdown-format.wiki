@@ -14,18 +14,18 @@
 ## Heading 2
 ### Heading 3
 
-### You can emphasize text by making it bold or italic:
+You can emphasize text by making it bold or italic:
 **Bold text**
 *Italic text*
 
-	### Lists can be easily created with hyphens or numbers:
+Lists can be easily created with hyphens or numbers:
 - Item 1
 - Item 2
 
 1. First item
 2. Second item
 
-	### Links and images can be inserted using brackets and parentheses:
+Links and images can be inserted using brackets and parentheses:
 [Link text](https://www.example.com)
 ![Image Alt Text](image.jpg)
 
