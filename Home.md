@@ -1,6 +1,6 @@
 # Third day learning of Internship
 
-1.	what is markdown format
+## 1.what is markdown format
 
 •	Markdown is a plain text formatting language that lets you add structure and style to your writing using simple symbols and conventions.
 
